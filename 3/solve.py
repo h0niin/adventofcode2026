@@ -12,7 +12,8 @@ for i in range(len(mapp)):
 print(ans)
 
 ans=set()
-trees = [(i,j) for i in range(len(mapp)) for j in range(len(mapp)) if mapp[i][j]=='#']
+treeslist = [(i,j) for i in range(len(mapp)) for j in range(len(mapp)) if mapp[i][j]=='#']
+trees = set(treeslist)
 for i in range(len(trees)):
     i1, j1 = trees[i]
     for j in range(i+1, len(trees)):
